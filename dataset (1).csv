@@ -1,0 +1,41 @@
+text,label
+"Name: Rahul Sharma, DOB: 2000-05-12, ID: 123456789012",1
+"Name: Priya Singh, DOB: 1998-11-22, ID: 987654321098",1
+"Name: Amit Verma, DOB: 1995-03-10, ID: 456789123456",1
+"Name: Neha Kapoor, DOB: 1999-07-19, ID: 789123456789",1
+"Name: Arjun Mehta, DOB: 2001-02-25, ID: 321654987012",1
+"Name: Kavya Nair, DOB: 1997-09-15, ID: 654987321456",1
+"Name: Rohit Gupta, DOB: 1996-12-05, ID: 147258369012",1
+"Name: Sneha Patil, DOB: 2002-03-18, ID: 258369147258",1
+"Name: Vikram Joshi, DOB: 1994-08-11, ID: 369147258369",1
+"Name: Pooja Desai, DOB: 2000-01-01, ID: 159357486215",1
+"Name: Ankit Shah, DOB: 1993-06-21, ID: 753159486321",1
+"Name: Meera Iyer, DOB: 1998-04-30, ID: 852456123789",1
+"Name: Suresh Kumar, DOB: 1990-10-10, ID: 951753852456",1
+"Name: Divya Reddy, DOB: 2001-11-23, ID: 357159852456",1
+"Name: Karan Malhotra, DOB: 1997-02-14, ID: 258147369852",1
+"Name: Disha Nakhawa, DOB: 2003, ID: 987654321012",1
+"Name: Aman Jain, DOB: 2002, ID: 123123123123",1
+"Name: Ritu Sharma, DOB: 1999, ID: 456456456456",1
+"Name: Kunal Mehta, DOB: 2001, ID: 789789789789",1
+"Name: Pankaj Verma, DOB: 1995, ID: 111222333444",1
+"Name: Disha, ID: 987654321012",0
+"Name: Rahul, ID: 123456789012",0
+"Name: Priya, ID: 987654321098",0
+"ID: 12345, Name missing",0
+Random text without any details,0
+"Name: Riya, ID: 123",0
+"DOB missing, ID: 987654",0
+"Name missing, DOB: 2001",0
+"Name: Rahul Sharma, ID missing",0
+"DOB: 1998-11-22, ID: 123456",0
+"Name: , DOB: , ID: ",0
+Invalid format text no proper fields,0
+"Name: Aman, DOB: 1999, ID: 12",0
+Only name present: Priya,0
+"ID: 000000, no other info",0
+DOB: 2000-05-12 only,0
+"Name: Kunal, DOB missing, ID missing",0
+Some random numbers 123456789,0
+"Name: Ravi, DOB: abc, ID: xyz",0
+Name missing completely,0
